@@ -2,7 +2,6 @@
 
 cs + business grad from the university of washington
 incoming swe at google, prev at aws iam
-
 &nbsp;
 
 grew up in nevada, where my parents wrote code for slot machines.  
